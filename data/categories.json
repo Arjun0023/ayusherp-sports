@@ -1,0 +1,86 @@
+[
+    {
+        "id": "turf",
+        "name": "Turf",
+        "slug": "turf",
+        "icon": "🏟️",
+        "description": "Premium artificial turf for football, cricket, and multi-sport arenas"
+    },
+    {
+        "id": "badminton-court",
+        "name": "Badminton Court",
+        "slug": "badminton-court",
+        "icon": "🏸",
+        "description": "Professional-grade badminton court flooring solutions"
+    },
+    {
+        "id": "pickle-ball-court",
+        "name": "Pickle Ball Court",
+        "slug": "pickle-ball-court",
+        "icon": "🎾",
+        "description": "Specialized pickle ball court surfaces for optimal play"
+    },
+    {
+        "id": "static-track",
+        "name": "Static Track",
+        "slug": "static-track",
+        "icon": "🏃",
+        "description": "High-performance running track surfaces"
+    },
+    {
+        "id": "zumba-hall-flooring",
+        "name": "Zumba Hall Flooring",
+        "slug": "zumba-hall-flooring",
+        "icon": "💃",
+        "description": "Shock-absorbent flooring for dance and fitness studios"
+    },
+    {
+        "id": "carpets",
+        "name": "Carpets",
+        "slug": "carpets",
+        "icon": "🧵",
+        "description": "Premium carpeting solutions for various applications"
+    },
+    {
+        "id": "office-flooring",
+        "name": "Office Flooring",
+        "slug": "office-flooring",
+        "icon": "🏢",
+        "description": "Professional office flooring with modern aesthetics"
+    },
+    {
+        "id": "interior-design",
+        "name": "Interior Design",
+        "slug": "interior-design",
+        "icon": "🎨",
+        "description": "Complete interior design and flooring solutions"
+    },
+    {
+        "id": "wall-papers",
+        "name": "Wall Papers",
+        "slug": "wall-papers",
+        "icon": "🖼️",
+        "description": "Designer wallpapers for stunning interiors"
+    },
+    {
+        "id": "vertical-garden",
+        "name": "Vertical Garden",
+        "slug": "vertical-garden",
+        "icon": "🌿",
+        "description": "Living wall solutions for green spaces"
+    },
+    {
+        "id": "artificial-flower-pot",
+        "name": "Artificial Flower Pot",
+        "slug": "artificial-flower-pot",
+        "icon": "🪴",
+        "description": "Realistic artificial plants and decorative pots"
+    },
+    {
+        "id": "epdm-flooring",
+        "name": "EPDM Flooring",
+        "slug": "epdm-flooring",
+        "icon": "🏀",
+        "description": "Durable EPDM rubber flooring for playgrounds and sports"
+    }
+]

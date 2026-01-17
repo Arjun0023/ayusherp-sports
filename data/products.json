@@ -1,0 +1,92 @@
+[
+    {
+        "id": "1",
+        "name": "Professional Football Turf",
+        "description": "High-quality artificial turf designed for professional football fields with superior durability",
+        "category": "turf",
+        "price": "₹2,50,000",
+        "image": "/images/products/football-turf.jpg",
+        "featured": true
+    },
+    {
+        "id": "2",
+        "name": "Indoor Badminton Court Mat",
+        "description": "Professional-grade PVC flooring for indoor badminton courts with excellent shock absorption",
+        "category": "badminton-court",
+        "price": "₹1,80,000",
+        "image": "/images/products/badminton-court.jpg",
+        "featured": true
+    },
+    {
+        "id": "3",
+        "name": "Pickle Ball Court Surface",
+        "description": "Specialized acrylic surface for pickle ball courts meeting international standards",
+        "category": "pickle-ball-court",
+        "price": "₹1,50,000",
+        "image": "/images/products/pickle-ball.jpg",
+        "featured": false
+    },
+    {
+        "id": "4",
+        "name": "Athletic Running Track",
+        "description": "Premium polyurethane running track surface for athletics and sports complexes",
+        "category": "static-track",
+        "price": "₹3,00,000",
+        "image": "/images/products/running-track.jpg",
+        "featured": true
+    },
+    {
+        "id": "5",
+        "name": "Zumba Studio Flooring",
+        "description": "Shock-absorbent vinyl flooring perfect for dance studios and fitness centers",
+        "category": "zumba-hall-flooring",
+        "price": "₹95,000",
+        "image": "/images/products/zumba-floor.jpg",
+        "featured": false
+    },
+    {
+        "id": "6",
+        "name": "Premium Office Carpet",
+        "description": "Luxury carpet tiles for corporate offices with stain-resistant technology",
+        "category": "carpets",
+        "price": "₹450/sq ft",
+        "image": "/images/products/office-carpet.jpg",
+        "featured": false
+    },
+    {
+        "id": "7",
+        "name": "Wooden Office Flooring",
+        "description": "Elegant wooden laminate flooring for modern office spaces",
+        "category": "office-flooring",
+        "price": "₹350/sq ft",
+        "image": "/images/products/wooden-floor.jpg",
+        "featured": true
+    },
+    {
+        "id": "8",
+        "name": "Designer Wallpaper Collection",
+        "description": "Premium textured wallpapers for residential and commercial interiors",
+        "category": "wall-papers",
+        "price": "₹250/sq ft",
+        "image": "/images/products/wallpaper.jpg",
+        "featured": false
+    },
+    {
+        "id": "9",
+        "name": "Vertical Garden System",
+        "description": "Complete vertical garden solution with automatic irrigation system",
+        "category": "vertical-garden",
+        "price": "₹75,000",
+        "image": "/images/products/vertical-garden.jpg",
+        "featured": false
+    },
+    {
+        "id": "10",
+        "name": "EPDM Playground Flooring",
+        "description": "Safe and durable EPDM rubber flooring for children's playgrounds",
+        "category": "epdm-flooring",
+        "price": "₹280/sq ft",
+        "image": "/images/products/epdm-floor.jpg",
+        "featured": true
+    }
+]
